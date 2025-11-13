@@ -1,5 +1,12 @@
 # adonis
 
+## 0.0.34
+
+### Patch Changes
+
+- Updated dependencies [[`58ea3de`](https://github.com/lingodotdev/lingo.dev/commit/58ea3dea8a1632746b216225ec37f3d8fbd09627)]:
+  - lingo.dev@0.115.1
+
 ## 0.0.33
 
 ### Patch Changes
