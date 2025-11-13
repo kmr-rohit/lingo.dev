@@ -1,5 +1,11 @@
 # lingo.dev
 
+## 0.115.1
+
+### Patch Changes
+
+- [`58ea3de`](https://github.com/lingodotdev/lingo.dev/commit/58ea3dea8a1632746b216225ec37f3d8fbd09627) - Uptake response_mime_type for google provider to support json response.
+
 ## 0.115.0
 
 ### Minor Changes
